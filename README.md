@@ -1,13 +1,13 @@
 # Vesper
 
-[下载最新版本 · Latest release](https://github.com/glows/Vesper-Releases/releases/latest)
+[下载 Mac 版 · Latest release](https://github.com/glows/Vesper-Releases/releases/latest)
 
-Vesper VR Player 在 Quest 上播放影片。Vesper Hub 在 Mac 上管理影片目录、只读共享和字幕服务。此仓库仅用于分发安装包和签名更新。
+Vesper VR Player 在 Quest 上播放影片。Vesper Hub 在 Mac 上管理影片目录、只读共享和字幕服务。此仓库仅分发 Mac 安装包和签名更新。
 
 | 设备 | 下载文件 | 安装方式 |
 | --- | --- | --- |
 | Apple Silicon Mac | `Vesper-Hub-…-macOS-arm64.zip` | 解压后将 Vesper Hub 拖入「应用程序」 |
-| Quest | `Vesper-VR-Player-…-Quest-local.zip` | 解压后按 QUICKSTART.md 侧载 APK，升级时保持签名一致 |
+| Quest | 仅通过 Meta Horizon Store 获取 | 在头显商店内安装和更新，以商店实际可用性为准 |
 
 ## 局域网共享
 
@@ -19,6 +19,6 @@ Vesper VR Player 在 Quest 上播放影片。Vesper Hub 在 Mac 上管理影片�
 
 ## 更新与校验
 
-在 Hub 的「设置 → 软件更新」中检查更新，或启用启动时检查。安装前先停止共享。Quest 需手动更新。
+在 Hub 的「设置 → 软件更新」中检查更新，或启用启动时检查。安装前先停止共享。
 
 发行页的 `SHA256SUMS` 可用于核对安装包。自动更新使用 `latest.json`、`latest.json.sig` 和 `.tar.gz`。请从发行页下载安装包，GitHub 自动生成的 Source code 压缩包仅含仓库说明。
